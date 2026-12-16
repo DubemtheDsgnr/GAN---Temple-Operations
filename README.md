@@ -15,7 +15,7 @@ This is a working prototype with invented sample people. It is not ready for rea
 ## What it does
 
 * **Sign in:** phone number or email with a password, forgot password with a 6 digit code, and invite codes
-* **Rosters:** automatic drafts, four rotation rules, clash and gap checks, standby, and publishing
+* **Rosters:** automatic drafts, four rotation rules, clash and gap checks, Fix all, standby, and publishing
 * **Sharing:** PDF, text for WhatsApp, and calendar files
 * **People:** teams, adding people to a team or from a roster, Excel and CSV upload, duplicate checks, and merging
 * **Calendar:** Hours of Worship, commemorative hours, festivals, and funerals
