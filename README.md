@@ -17,10 +17,11 @@ This is a working prototype with invented sample people. It is not ready for rea
 * **Sign in:** phone number or email with a password, forgot password with a 6 digit code, and invite codes
 * **Rosters:** automatic drafts, four rotation rules, clash and gap checks, standby, and publishing
 * **Sharing:** PDF, text for WhatsApp, and calendar files
-* **People:** teams, list import, duplicate checks, and merging
+* **People:** teams, adding people to a team or from a roster, Excel and CSV upload, duplicate checks, and merging
 * **Calendar:** Hours of Worship, commemorative hours, festivals, and funerals
 * **Openings:** volunteers show interest, then are scheduled in turn
 * **SOPs:** drafts, approval, versions, and read confirmation
+* **Layouts:** every view as a list or as boxes
 * **Setup:** sections, duty areas, posts, backup, and restore
 
 ## Try it
