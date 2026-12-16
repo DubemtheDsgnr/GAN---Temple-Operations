@@ -21,6 +21,8 @@ This is a working prototype with invented sample people. It is not ready for rea
 * **Calendar:** Hours of Worship, commemorative hours, festivals, and funerals
 * **Openings:** volunteers show interest, then are scheduled in turn
 * **SOPs:** drafts, approval, versions, and read confirmation
+* **Finding things:** search, filters and sorting on every list
+* **Errors:** clear messages beside the field or problem, with how to fix it
 * **Layouts:** every view as a list or as boxes
 * **Setup:** sections, duty areas, posts, backup, and restore
 
