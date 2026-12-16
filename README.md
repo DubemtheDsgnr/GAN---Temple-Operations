@@ -1,4 +1,4 @@
-# Temple Operations
+# GAN Temple Operations
 
 A duty roster web app for the Temple. This is Phase 1: rosters and schedules.
 
