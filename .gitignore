@@ -1,0 +1,8 @@
+# Backups hold real names and phone numbers. Never commit them.
+*backup*.json
+*.csv
+*.xlsx
+.env*
+.vercel
+.DS_Store
+node_modules
